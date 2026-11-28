@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="images/project-cover.png" width="100%">
+</div>
+
+
 # ESP32 Bench PSU Monitor
 
 **Real-time DC voltage, current, and power monitoring using ESP32 and
