@@ -1,7 +1,8 @@
 <div align="center">
-  <img src="images/project-cover.png" width="100%">
+  <img src="images/resized-image.png" width="100%" alt="ESP32 Smart Power Meter">
 </div>
 
+---
 
 # ESP32 Bench PSU Monitor
 
